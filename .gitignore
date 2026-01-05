@@ -1,0 +1,23 @@
+ # Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.env/
+
+# Streamlit
+.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# ML models
+models/*.keras
+
+# Logs
+*.log
+
