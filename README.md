@@ -92,7 +92,7 @@ emotion-app/
 
 ### 1️⃣ Clone the repository
 ```bash
-git clone https://github.com/your-username/emotion-based-music-recommender.git
+git clone https://github.com/ramya-11-git/Emotion-app.git
 cd emotion-based-music-recommender
 ```
 
